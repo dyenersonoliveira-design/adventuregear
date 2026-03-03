@@ -1,0 +1,111 @@
+body {
+  font-family: "Poppins", sans-serif;
+  font-size: clamp(16px, 1.2vw, 18px);
+  /* Responsive text size */
+  background-color: #f6f3f3;
+  line-height: 1.5;
+}
+
+.bg-verde { /* nav bar color*/
+  background-color: #2f5d3a
+}
+
+.card {
+  border-radius: auto;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.hero {
+  background:
+    linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.35)),
+    /* linear gradient *https://getbootstrap.com/docs/5.3/utilities/background/#background-gradient */
+    url("bannerimage.jpg") center/cover no-repeat;
+  min-height: clamp(280px, 50vh, 450px);
+  /* Responsive hero height */
+  display: flex;
+  align-items: center;
+}
+
+.hero h1 {
+  font-family: "Bungee", sans-serif;
+  /*font from google fonts: https://fonts.google.com/selection/embed */
+  font-size: clamp(2.2rem, 6vw, 5rem);
+  /* font responsivity: "https://www.youtube.com/watch?v=aiZdDRqEfII" */
+  font-weight: 400;
+}
+
+.btn-success {
+  /* Custom button color - " https://www.w3schools.com/css/css3_buttons.asp" */
+  background-color: #4a5a2c;
+  border: none;
+  color: #fff;
+}
+
+.carousel-content {
+  padding: 40px;
+  background: white;
+}
+
+/* Badge style */
+.chapter-badge {
+  display: inline-block;
+  background-color: #2f5d3a;
+  color: white;
+  padding: 6px 14px;
+  font-size: 0.8rem;
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+
+/* Image styling */
+.carousel-image {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+}
+
+/* Prevent height jump */
+.carousel-item {
+  min-height: 0px;
+}
+
+/* Hover effect: "https://www.w3schools.com/css/css3_buttons_hover.asp" */
+.carousel-image:hover {
+  transform: scale(1.03);
+  transition: 0.4s;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+
+  .carousel-image {
+    height: 250px;
+  }
+
+  .carousel-content {
+    padding: 25px;
+  }
+
+  .carousel-item {
+    min-height: auto;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .hero {
+    text-align: center;
+    padding: 1.5rem;
+  }
+}
+
+/* Tablet */
+@media (min-width: 577px) and (max-width: 992px) {
+  .hero {
+    padding: 2rem;
+  }
+}

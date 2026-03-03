@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>AdventureGear Co. </title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="external.css">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+  <!-- NAVBAR --> <!-- get on https://getbootstrap.com/docs/5.3/components/navbar/  --> <!-- -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-verde">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">AdventureGear</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="nav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="products.html">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contacts</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION --> <!-- https://www.youtube.com/watch?v=VMV0xLCI9rw&list=PL0YuSuacUEWuJN3qb6NP15bzqd8w_oAj7&index=10: image type banner, and how to aloccate some images -->
+   <!-- navigation tools: https://www.youtube.com/watch?v=kPUkwhKXlxw&list=PL0YuSuacUEWuJN3qb6NP15bzqd8w_oAj7&index=35 -->
+  <section class="hero text-center text-light d-flex align-items-center justify-content-center">
+
+    <div>
+      <h1>Gear Up. Get Out.</h1>
+      <p>Your adventure starts here.</p>
+    </div>
+  </section>
+
+  <section class="container mt-5 mb-5"> 
+    <h2 class="fw-bold section-title text-center"> Experience the Adventure </h2>
+    
+    <!-- Main Card -->
+    <div class="card shadow-lg mb-4">
+      <div class="card-body">
+
+        <!-- Carrousel --> <!-- "https://getbootstrap.com/docs/5.0/components/carousel/", "https://www.youtube.com/watch?v=nS_Ht0lT-uQ&list=PLEGWy2sQ80YvVN5L93f_B67FowQLV-Jnd" 
+         "https://www.youtube.com/watch?v=aFGakm0-OJM";   -->
+        <div id="productCarousel" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="row text-center g-3">
+                <div class="col-md-4">
+                  <img src="index-images/image1.jpg" class="img-fluid" alt="Featured product 1">
+                </div>
+                <div class="col-md-4">
+                  <img src="index-images/image2.jpg" class="img-fluid" alt="Featured product 2">
+                </div>
+                <div class="col-md-4">
+                  <img src="index-images/image3.jpg" class="img-fluid" alt="Featured product 3">
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="row text-center g-3">
+                <div class="col-md-4">
+                  <img src="index-images/image4.jpg" class="img-fluid" alt="Featured product 4">
+                </div>
+                <div class="col-md-4">
+                  <img src="index-images/image5.jpg" class="img-fluid" alt="Featured product 5">
+                </div>
+                <div class="col-md-4">
+                  <img src="index-images/image6.jpg" class="img-fluid" alt="Featured product 6">
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+<!-- quick prev/next buttons so it's more intuitive --> <!--buttons https://www.youtube.com/watch?v=aFGakm0-OJM&list=PL0YuSuacUEWuJN3qb6NP15bzqd8w_oAj7&index=30 min 02:30
+ "https://getbootstrap.com/docs/5.3/components/carousel/#methods" -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#productCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#productCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>
+
+      <div class="row justify-content-center mt-4">
+        <div class="col-12 col-lg-10">
+          <p class="text-justify mb-5">
+            AdventureGear Co. was created from the belief that movement is life. In a world where routines often keep
+            people seated, distracted, and connected, our company chose a different direction: movement!
+            We believe that real progress begins with a step into the nature and all its challenges.
+            For us, hiking and outdoor explorations are transformative experiences that strengthen the body, 
+            sharpen the mind, and restore the personal balance. But "barefoots" in the nature here starts very weel equipped.
+          </p>
+        </div>
+      </div>
+  </section>
+
+  <!-- objetive carousel --> 
+  <section class="container my-5">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold section-title">Our Story & Purpose</h2>
+      <p class="section-subtitle">
+        Discover the philosophy behind AdventureGear Co.
+      </p>
+    </div>
+
+    <div id="objectivesCarousel" class="carousel slide shadow-lg rounded-4 overflow-hidden" data-bs-ride="carousel">
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#objectivesCarousel" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#objectivesCarousel" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#objectivesCarousel" data-bs-slide-to="2"></button>
+        <!-- buttons to go to the next slide-->
+      </div>
+
+      <div class="carousel-inner">
+
+        <!-- Slide 1 --> <!-- fluid image with the carousel: "https://getbootstrap.com/docs/4.0/content/images/" -->
+        <div class="carousel-item active">
+          <div class="carousel-content">
+            <div class="row align-items-center g-4">
+              <div class="col-12 col-md-6">
+                <h3 class="fw-bold">Movement Is Our Nature</h3>
+                <p>AdventureGear Co. was born from a simple belief: movement is essential for an balanced lifestyle.
+                  From this belief, our wish it is to give reliable gadgets to our customers enjoy the time outside, improving the experience
+                  in several activities. The transformations starts inside, but we want to participate of every step outside. </p>
+              </div>
+              <div class="col-12 col-md-6">
+                <img src="index-images/image7.jpg" class="carousel-image img-fluid rounded-3" alt="Hiking in nature">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+          <div class="carousel-content">
+            <div class="row align-items-center g-4">
+              <div class="col-12 col-md-6">
+                <h3 class="fw-bold">Words Shape Action</h3>
+                <p>At the core of AdventureGear Co. lies one powerful idea: words inspire movement.
+                For that reason, our products carry our vision in each of them. Our products are not just gear — they are Fearless, 
+                Bold, Summit, Elevate, Endure and many other manifestations that we want that you keep in life.
+                When you wear AdventureGear, you are equipped not only for the outdoors but with our best wishes.</p>
+              </div>
+              <div class="col-12 col-md-6">
+                <img src="index-images/image8.jpg" class="carousel-image img-fluid rounded-3"
+                  alt="AdventureGear philosophy">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-item">
+          <div class="carousel-content">
+            <div class="row align-items-center g-4">
+
+              <div class="col-12 col-md-6">
+                <h3 class="fw-bold">Healthy Body. Free Mind.</h3>
+                <p>We promote a lifestyle based in outdoor exploration, peace, strength and balance
+                Nature is therapy and with us your well-being is built outdoors with safety equipment.
+                Our vision is a global community that chooses trails over traffic and growth over sedentarism.</p>
+              </div>
+              <div class="col-12 col-md-6">
+                <img src="index-images/image9.jpg" class="carousel-image img-fluid rounded-3" alt="Outdoor well-being">
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Controls -->  <!-- arrows to navigate throught the carousel https://www.youtube.com/watch?v=aFGakm0-OJM&list=PL0YuSuacUEWuJN3qb6NP15bzqd8w_oAj7&index=30 
+       -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#objectivesCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+
+      <button class="carousel-control-next" type="button" data-bs-target="#objectivesCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </section>
+  
+  <!-- FOOTER -->
+  <!-- The footer made the site more intuitive, avoiding the necessity of the customer screll up the whole page to have acess to the main menu-->
+  <!--https://getbootstrap.com/docs/5.3/components/card/#header-and-footer -->
+  <footer class="bg-dark text-light p-4 text-center">
+    
+    <p class="mb-2">&copy; 2026 AdventureGear Co.</p>
+    <a href="index.html" class="text-light text-decoration-none">Home</a> |
+    <a href="products.html" class="text-light text-decoration-none">Products</a> |
+    <a href="contact.html" class="text-light text-decoration-none">Contact</a>
+  
+  <div class="mt-3">
+    <h5>Our Location</h5>
+    <p class="mb-0">
+      <strong> Address: </strong>14 Strand Street Little, Dublin, Ireland. <strong>Email:</strong> info@adventuregear.ie. <Strong> Phone: </Strong>
+      +353 83 123 4567
+    </p>
+  </div>
+
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- External JS -->
+  <script src="script.js"></script>
+
+
+</body>
+
+</html>
+
+<!-- 
+
+            Google Fonts  
+
+Google Fonts. (2024). Poppins & Bungee Fonts: https://fonts.google.com/
+
+            Bootstrap Official Documentation
+
+Bootstrap - Navbar Componen: https://getbootstrap.com/docs/5.3/components/navbar/
+
+Bootstrap - Carousel Component: https://getbootstrap.com/docs/5.3/components/carousel/
+
+Bootstrap - Card Component: https://getbootstrap.com/docs/5.3/components/card/
+
+Bootstrap - Card Header & Footer: https://getbootstrap.com/docs/5.3/components/card/#header-and-footer
+
+Bootstrap - Grid System: https://getbootstrap.com/docs/5.3/layout/grid/
+
+Bootstrap - Form Validation: https://getbootstrap.com/docs/5.3/forms/validation/; 
+
+Bootstrap - Images (Fluid Images): https://getbootstrap.com/docs/4.0/content/images/
+
+Bootstrap - Background Utilities: https://getbootstrap.com/docs/5.3/utilities/background/; 
+
+Bootstrap - Buttons: https://getbootstrap.com/docs/5.0/components/buttons/
+
+              W3Schools References
+
+W3Schools  - JavaScript Form Validation: https://www.w3schools.com/js/js_validation.asp
+                               
+
+W3Schools - Filter Elements with JavaScript: https://www.w3schools.com/howto/howto_js_filter_elements.asp; 
+                                            https://www.w3schools.com/howto/howto_js_filter_elements.asp#gsc.tab=0 
+
+W3Schools - CSS Buttons: https://www.w3schools.com/css/css3_buttons.asp
+
+W3Schools - CSS Button Hover Effects: https://www.w3schools.com/css/css3_buttons_hover.asp; 
+
+W3Schools - CSS Responsive Web Design: https://www.w3schools.com/css/css_rwd_intro.asp
+
+W3Schools - CSS Media Queries: https://www.w3schools.com/css/css_rwd_mediaqueries.asp
+
+              YouTube class tutorials:
+
+Hero image/banner implementation: https://www.youtube.com/watch?v=VMV0xLCI9rw
+
+Navigation tools: https://www.youtube.com/watch?v=kPUkwhKXlxw
+
+Bootstrap Carousel: https://www.youtube.com/watch?v=nS_Ht0lT-uQ
+
+Carousel controls, buttons: https://www.youtube.com/watch?v=aFGakm0-OJM
+
+Bootstrap Card groups: https://www.youtube.com/watch?v=YecCOst00GA
+
+Form validation tutorial: https://www.youtube.com/watch?v=e7ZgdFcKsoI; 
+                          https://www.youtube.com/watch?v=zNIfyHbVbYw;
+                          https://www.youtube.com/watch?v=jbzZUuN1sRA;
+                         
+
+Responsive font sizing: ttps://www.youtube.com/watch?v=aiZdDRqEfII
+
+            MDN_
+
+Validation tools: 
+            https://developer.mozilla.org/en-US/docs/Web/API/EventTarget/addEventListener
+            https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/input/email
+
+
+
+            STACK OVERFLOW
+            
+Java Script Validation: https://stackoverflow.com/questions/1344319/how-to-validate-input-using-javascript
+
+
+            IMAGES
+
+All the images on this sites was gotten on  "https://www.freepik.com/search?format=search&last_filter=query&last_value=MOUNTAINS&query=MOUNTAINS&selection=1"
+
+-->
